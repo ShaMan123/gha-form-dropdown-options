@@ -51,13 +51,13 @@ body:
       label: Updating Dates
       description: Choose a day next week
       options:
-        - 2027-1-08
         - 2027-1-09
         - 2027-1-10
         - 2027-1-11
         - 2027-1-12
         - 2027-1-13
         - 2027-1-14
+        - 2027-1-15
     validations:
       required: true
   - type: textarea
